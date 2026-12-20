@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/bench/jit_fuzz.py", line 11, in <module>
+    cache, dest = map(Path, sys.argv[1:])
+    ^^^^^^^^^^^
+ValueError: too many values to unpack (expected 2)
+exit=1

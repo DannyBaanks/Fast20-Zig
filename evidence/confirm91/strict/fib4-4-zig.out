@@ -1,0 +1,11 @@
+MALBOLGELISP V1.2 (2020-2021, PALAIOLOGOS)
+DOT COMMANDS:  .F(eatures)  .A(uthor)  .R(eset)  .M(emory)  .S(ymbols)  .E(xport)  .I(mport)
+% .......................................................|.
+(lambda (n) (#0 (iterateN n (lambda (x) (tie (#1 x) (+ (#0 x) (#1 x)))) (quote (0 1)))))
+% .....|.............................................................................................................................
+8
+% 
+There is a sky illuminating us
+Someone is out there that we truly trust
+There is a rainbow for you and me
+A beautiful sunrise eternally

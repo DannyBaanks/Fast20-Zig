@@ -1,0 +1,12 @@
+PASS  f20-eof-value                  
+PASS  f20-echo                       
+PASS  f20-rot                        
+PASS  f20-rot-twice                  
+PASS  f20-crz                        
+PASS  f20-movd-fill                  
+PASS  f20-movd-chain                 
+PASS  f20-movd-far                   
+PASS  f20-no-whitespace-skip         
+PASS  f20-nop-run                    
+
+10 passed, 0 failed, 0 informational

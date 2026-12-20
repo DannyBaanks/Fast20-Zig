@@ -1,0 +1,12 @@
+Conformance: 10/10 each (C, Zig, Rust)
+Differential: 2313
+Phase/value: 13254
+Lisp arithmetic: 8/8 (JIT, --no-jit, Rust, C)
+startup: median peak RSS Rust 3204.3 MiB Zig 1797.7 MiB
+startup: Rust 4.6593s Zig 2.4284s ratio 1.919x
+fib4: median peak RSS Rust 3204.2 MiB Zig 1797.6 MiB
+fib4: Rust 20.4801s Zig 5.4692s ratio 3.745x
+fib1: median peak RSS Rust 3204.5 MiB Zig 1797.7 MiB
+fib1: Rust 36.3585s Zig 8.6851s ratio 4.186x
+Geometric mean 3.110x, speed gate True, first run >=6 GiB True
+Measured gates satisfied. Check host and toolchain against PREREG.

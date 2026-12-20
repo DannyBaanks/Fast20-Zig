@@ -1,0 +1,12 @@
+FAIL  f20-eof-value                  output differs at byte 0: got  want \xda
+FAIL  f20-echo                       output differs at byte 0: got  want AB
+FAIL  f20-rot                        output differs at byte 0: got  want \x17
+FAIL  f20-rot-twice                  output differs at byte 0: got  want \xe3\xe6
+FAIL  f20-crz                        output differs at byte 0: got  want \x128
+FAIL  f20-movd-fill                  output differs at byte 0: got  want \x17
+FAIL  f20-movd-chain                 output differs at byte 0: got  want \xe7\x9e
+FAIL  f20-movd-far                   output differs at byte 0: got  want \xe1\x0f\x16
+FAIL  f20-no-whitespace-skip         output differs at byte 0: got  want W
+FAIL  f20-nop-run                    output differs at byte 0: got  want N
+
+0 passed, 10 failed, 0 informational

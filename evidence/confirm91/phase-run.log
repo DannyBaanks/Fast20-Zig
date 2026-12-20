@@ -1,0 +1,6 @@
+positions 20 {True: 2820}
+positions 40 {True: 5640}
+positions 60 {True: 8460}
+positions 80 {True: 11280}
+phase sweep {True: 13254}
+exit=0

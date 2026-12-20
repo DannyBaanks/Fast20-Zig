@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/bench/confirm.py", line 40, in <module>
+    raise ValueError(hashes)
+ValueError: {'lisp.mb': '3ee0a1c0f1adf9cbf6ac55887fdbc2ad17c1284520dc89a5d9bab259b83039f3', 'fastbolge': '1db57ac80ada91d187e42788f3ea25f3a1c906ec38dd2334f7933453e1ba5a0f', 'fast20-zig': 'aa17215188998db9ca7ffdbc9447fdcbebce9c3cb809cff2042443241d246b29', 'fast20': '2054832609a53e14f28ea16fbf3c9a5068d5a6fc1577aed9a053919e49f4dfb5', 'baseline_runs.tsv': 'a8a8c5414998c8077c601625eb6022a3f6c75161e53ac04c8389a4fd73d19e83', 'confirm.py': '8c525863ac17c3308838844611b0a34cb12a0d776ff612915077bd8e3f099c16'}
+exit=1

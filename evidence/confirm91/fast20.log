@@ -1,0 +1,12 @@
+FAIL  f20-eof-value                  crashed with signal 11
+FAIL  f20-echo                       crashed with signal 11
+FAIL  f20-rot                        crashed with signal 11
+FAIL  f20-rot-twice                  crashed with signal 11
+FAIL  f20-crz                        crashed with signal 11
+FAIL  f20-movd-fill                  crashed with signal 11
+FAIL  f20-movd-chain                 crashed with signal 11
+FAIL  f20-movd-far                   crashed with signal 11
+FAIL  f20-no-whitespace-skip         crashed with signal 11
+FAIL  f20-nop-run                    crashed with signal 11
+
+0 passed, 10 failed, 0 informational

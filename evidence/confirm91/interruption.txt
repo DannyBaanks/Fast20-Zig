@@ -1,0 +1,1 @@
+First timed series terminated by SIGTERM (shell status 143) during fib1-3-rust. No valid time or output for this attempt. No partial rows used in the strict series.

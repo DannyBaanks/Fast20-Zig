@@ -1,0 +1,84 @@
+{
+ "command": [
+  "<HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/.zig-cache/cert91/zig/bin/fast20-zig",
+  "-m",
+  "fast20"
+ ],
+ "counts": {
+  "PASS": 0,
+  "FAIL": 10,
+  "INFO": 0
+ },
+ "results": [
+  {
+   "name": "f20-eof-value",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want \\xda",
+   "seconds": 0.002
+  },
+  {
+   "name": "f20-echo",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want AB",
+   "seconds": 0.001
+  },
+  {
+   "name": "f20-rot",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want \\x17",
+   "seconds": 0.001
+  },
+  {
+   "name": "f20-rot-twice",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want \\xe3\\xe6",
+   "seconds": 0.001
+  },
+  {
+   "name": "f20-crz",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want \\x128",
+   "seconds": 0.001
+  },
+  {
+   "name": "f20-movd-fill",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want \\x17",
+   "seconds": 0.001
+  },
+  {
+   "name": "f20-movd-chain",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want \\xe7\\x9e",
+   "seconds": 0.001
+  },
+  {
+   "name": "f20-movd-far",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want \\xe1\\x0f\\x16",
+   "seconds": 0.001
+  },
+  {
+   "name": "f20-no-whitespace-skip",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want W",
+   "seconds": 0.001
+  },
+  {
+   "name": "f20-nop-run",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "output differs at byte 0: got  want N",
+   "seconds": 0.001
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+.zig-cache/
+zig-out/
+__pycache__/
+*.pyc
+/evidence/*
+!/evidence/confirm91/
+!/evidence/g0/

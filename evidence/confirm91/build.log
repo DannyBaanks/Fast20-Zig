@@ -1,0 +1,103 @@
++ date -u
+Sun Dec 20 18:39:39 UTC 2026
++ uname -a
+Linux <HOST> 7.0.0-44-generic #44~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 20:33:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
++ free -b
+               total        used        free      shared  buff/cache   available
+Mem:     15944617984 10183835648   913571840   901537792  6094577664  5760782336
+Swap:    20238557184  6233292800 14005264384
++ lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           48 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD Ryzen 5 8645HS w/ Radeon 760M Graphics
+CPU family:                              25
+Model:                                   117
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+Stepping:                                2
+Frequency boost:                         enabled
+CPU(s) scaling MHz:                      67%
+CPU max MHz:                             5017.8340
+CPU min MHz:                             409.6200
+BogoMIPS:                                8583.84
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good amd_lbr_v2 nopl xtopology nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpuid_fault cpb cat_l3 cdp_l3 hw_pstate ssbd mba perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local user_shstk avx512_bf16 clzero irperf xsaveerptr rdpru wbnoinvd cppc arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold vgif x2avic v_spec_ctrl vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid overflow_recov succor smca fsrm flush_l1d amd_lbr_pmc_freeze
+Virtualization:                          AMD-V
+L1d cache:                               192 KiB (6 instances)
+L1i cache:                               192 KiB (6 instances)
+L2 cache:                                6 MiB (6 instances)
+L3 cache:                                16 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-11
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Mitigation; Safe RET
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP always-on; PBRSB-eIBRS Not affected; BHI Not affected
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Mitigation; Clear CPU buffers
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
++ rustc --version
+rustc 1.98.1 (48a229cea 2026-09-01)
++ zig version
+0.16.0
++ clang --version
+clang version 21.0.0 (https://github.com/swiftlang/llvm-project.git fb5f84d903a3b4e7aea15cd5666598a46f56c833)
+Target: x86_64-unknown-linux-gnu
+Thread model: posix
+InstalledDir: <HOME>/.local/share/swiftly/toolchains/6.4.2/usr/bin
++ sha256sum '<HOME>/Development/ISyCo/experiments0000/MalbolgeLisp Vs Isyco/malbolge-lisp-master/malbolge-lisp-master/fast20.c' <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/classic.rs <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/fast20.rs <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/lib.rs <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/main.rs <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/mem.rs <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/wasm.rs <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/corridor.zig <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/fast20.zig <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/jit.zig <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/main.zig <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/mem.zig <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/profile.zig <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/tables.zig <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/tests.zig <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/trace.zig
+607467b591f3446e7e54dfccfee0fff867a03f325ca2767ff49be71e8a431143  <HOME>/Development/ISyCo/experiments0000/MalbolgeLisp Vs Isyco/malbolge-lisp-master/malbolge-lisp-master/fast20.c
+8d3f1c62b5d01fd5570e0ff90154a02b74db22e5bea7529e44a704f0bf51bda6  <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/classic.rs
+e703d8a7a24a134ca9a1f59f849f907626595d030dd551c89d2dc8cfcd216d5f  <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/fast20.rs
+7bd2bf6fada3f8315374f12b604657999d2c6a53f53057ad15c21a7c5bbe9e0c  <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/lib.rs
+1bdaf11c50bf68538bb9362bcee396303afa52d71a30b073ff50e82ce664fb75  <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/main.rs
+939c4d1151836f00beb1b8ea184ae9ec0313508e54dac2a4f117d08a6d995874  <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/mem.rs
+679bb5b676cefcc339742000af9e2bbf1fcf4f28041cf319a248954d7e4478e0  <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/src/wasm.rs
+199c3e9859d2162138fd3d55cdd725e234f2b4e2d7c65e3b7fa401028d627492  <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/corridor.zig
+605b4f88a53d5b819dcca8aca738fcf02dcd7fe1a22d04fc08bd1ef4b9619ba6  <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/fast20.zig
+596f6ea854aa80868b97486e1f07375212b4db8723a6caafbce8328c343e1012  <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/jit.zig
+1ec5643c6fd986123690c813655f0ca48dc9fcb777eab82c8605ab611f1007fa  <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/main.zig
+314b65fdc4aa127b985dc694769d446e13bdd8f8a9abbd1dff9086f9acbb942d  <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/mem.zig
+f77f5b75e8e0bd4b3359526cfe4385c05cdfdc851719e07b8ed96e6861aa5bcf  <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/profile.zig
+82f9d70bd666370872ec62b216629606bcf8e753bfe67046ee9755a691f99d9d  <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/tables.zig
+7d1e5fea67463e9ce507fb5003ed8bc31d059ca20943d5515eb09211310324a5  <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/tests.zig
+5ed81606d2d297dcae8338b5c934f4ce4dc1f35fb6908e7f95ed438389db9b9b  <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/src/trace.zig
++ clang -O3 -march=native '<HOME>/Development/ISyCo/experiments0000/MalbolgeLisp Vs Isyco/malbolge-lisp-master/malbolge-lisp-master/fast20.c' -o <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/.zig-cache/cert91/fast20
++ RUSTFLAGS='-C target-cpu=native'
++ cargo build --offline --locked --release --manifest-path <HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter/Cargo.toml --target-dir <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/.zig-cache/cert91/rust
+   Compiling fastbolge v0.1.0 (<HOME>/Development/ISyCo/.arena_refs/EastAgile-Malbolge/interpreter)
+    Finished `release` profile [optimized] target(s) in 5.43s
++ cd <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig
++ zig build -Doptimize=ReleaseFast -Dcpu=native -p <HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/.zig-cache/cert91/zig --summary all
+Build Summary: 5/5 steps succeeded
+install success
++- install fast20-zig success
+|  +- compile exe fast20-zig ReleaseFast native success 20s MaxRSS:572M
++- install fast20-profile success
+   +- compile exe fast20-profile ReleaseFast native success 18s MaxRSS:569M
+
++ zig build test --summary all
+Build Summary: 3/3 steps succeeded; 12/12 tests passed
+test success
++- run test 12 pass (12 total) 4s MaxRSS:22M
+   +- compile test Debug native success 3s MaxRSS:414M
+
++ echo exit=0
+exit=0

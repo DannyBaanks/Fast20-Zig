@@ -1,0 +1,2 @@
+fast20-zig: load_ms=147.45 exec_ms=2083.36 2401426209 steps in 2.231s (1076.5 M steps/s) [corridors: steps=30568193 hits=156956 fast=156429 part=12897 act=433 mat=0 flush=2 dinval=433] [jit: comp=304 hits=537593 steps=2032180455 bails=491449 invals=1]
+  jit-rej: samples=487 conflict=0 not_always_nop=0 nonnop_odd=0 limits=0 d_overlap=0 short=194

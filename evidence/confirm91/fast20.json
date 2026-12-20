@@ -1,0 +1,82 @@
+{
+ "command": [
+  "<HOME>/Development/ISyCo/workspace/assembly/malbolge/fast20_zig/.zig-cache/cert91/fast20"
+ ],
+ "counts": {
+  "PASS": 0,
+  "FAIL": 10,
+  "INFO": 0
+ },
+ "results": [
+  {
+   "name": "f20-eof-value",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.151
+  },
+  {
+   "name": "f20-echo",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.125
+  },
+  {
+   "name": "f20-rot",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.111
+  },
+  {
+   "name": "f20-rot-twice",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.105
+  },
+  {
+   "name": "f20-crz",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.105
+  },
+  {
+   "name": "f20-movd-fill",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.101
+  },
+  {
+   "name": "f20-movd-chain",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.094
+  },
+  {
+   "name": "f20-movd-far",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.098
+  },
+  {
+   "name": "f20-no-whitespace-skip",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.097
+  },
+  {
+   "name": "f20-nop-run",
+   "mode": "fast20",
+   "verdict": "FAIL",
+   "detail": "crashed with signal 11",
+   "seconds": 1.095
+  }
+ ]
+}
